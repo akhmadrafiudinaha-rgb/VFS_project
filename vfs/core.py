@@ -1,11 +1,3 @@
-"""
-core.py - Inti Virtual File System (VFS)
-
-Susunan disk.vfs (10 MB):
-  Blok 0            : Superblock (info disk)
-  Blok 1 - 128      : Metadata (tabel inode, disimpan dalam format JSON)
-  Blok 129 - 20479  : Blok data (isi file)
-"""
 import json
 import math
 import os
