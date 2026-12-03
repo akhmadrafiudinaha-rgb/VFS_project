@@ -1,0 +1,13 @@
+# Cache Python
+__pycache__/
+*.pyc
+
+# Data hasil program (dibuat otomatis)
+disk.vfs
+sync_state.json
+
+# Folder sinkronisasi di Desktop (tidak ikut repository)
+VFS_Drive/
+
+# Editor
+.vscode/
