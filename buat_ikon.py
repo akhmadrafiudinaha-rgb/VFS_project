@@ -1,7 +1,3 @@
-"""
-buat_ikon.py - Membuat semua ikon PNG untuk folder assets.
-Jalankan sekali: python buat_ikon.py
-"""
 import os
 import struct
 import zlib
