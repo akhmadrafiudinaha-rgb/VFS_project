@@ -1,7 +1,3 @@
-"""
-operations.py - Perintah VFS dalam bentuk fungsi yang mudah dipanggil.
-Dipakai oleh main.py dan nanti oleh GUI.
-"""
 from vfs.core import VFSError
 
 
