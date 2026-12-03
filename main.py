@@ -1,7 +1,3 @@
-"""
-main.py - Menu terminal untuk Virtual File System.
-Cara menjalankan: python main.py
-"""
 import os
 import shlex
 
