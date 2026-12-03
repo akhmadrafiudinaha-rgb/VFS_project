@@ -1,11 +1,3 @@
-"""
-sync.py - Sinkronisasi dua arah antara VFS dan folder VFS_Drive di Windows.
-
-Cara kerja:
-- sync_state.json menyimpan kondisi terakhir kedua sisi.
-- Perubahan di VFS diterapkan ke folder, dan perubahan di folder diterapkan ke VFS.
-- Kalau kedua sisi berubah bersamaan dan hasilnya beda, versi VFS yang dipakai.
-"""
 import hashlib
 import json
 import os
