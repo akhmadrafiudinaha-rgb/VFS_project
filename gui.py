@@ -1,7 +1,3 @@
-"""
-gui.py - Antarmuka VFS tema gelap: panel VFS (kiri) dan folder VFS_Drive (kanan).
-Jalankan: python gui.py
-"""
 import os
 import tkinter as tk
 from tkinter import ttk
